@@ -1,7 +1,79 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-27T03:56:00.983Z",
+  "updatedAt": "2026-12-01T01:18:06.523Z",
   "collections": [
+    {
+      "id": "grok_x_2126728038104858926",
+      "title": "橙色MOVE精华主图",
+      "category": "电商视觉",
+      "commerceType": "产品主图",
+      "tags": [
+        "产品主图",
+        "护肤",
+        "滴管瓶",
+        "白底",
+        "文生图",
+        "Grok X 公开搜索"
+      ],
+      "prompt": "Premium instant motivation serum bottle, sleek frosted glass dropper bottle, glowing vibrant orange liquid inside, glossy black dropper cap, bold modern \"MOVE\" logo printed on the front, small tagline \"Instant Motivation Serum\" under the logo, tiny energy sparks around the bottle, soft sunrise orange to sunny yellow glow reflecting on the glass, centered composition, slight low angle, pure white background, soft studio lighting, subtle reflection on a white surface, crisp shadows, high-end cosmetic product photography, playful premium aesthetic, ultra sharp detail",
+      "image": "https://pbs.twimg.com/media/HYOn4PtaAAAjGUS.jpg",
+      "images": [
+        "https://pbs.twimg.com/media/HYOn4PtaAAAjGUS.jpg"
+      ],
+      "rawImages": [
+        "https://pbs.twimg.com/media/HYOn4PtaAAAjGUS.jpg"
+      ],
+      "referenceImages": [],
+      "aspectRatio": "1:1",
+      "model": "Nano Banana 2.1",
+      "mediaType": "image",
+      "source": "Grok X 公开搜索",
+      "sourceUrl": "https://x.com/azed_ai/status/2126728038104858926",
+      "url": "https://x.com/azed_ai/status/2126728038104858926",
+      "domain": "x.com",
+      "date": "2026-11-30",
+      "timestamp": 1796004220139,
+      "collectedAt": "2026-11-30T02:03:40.139Z",
+      "githubSyncedAt": "2026-11-30T02:03:40.139Z",
+      "domesticSyncedAt": "2026-12-01T01:18:06.522Z"
+    },
+    {
+      "id": "grok_x_2127052987810140378",
+      "title": "芦荟护肤奢华广告",
+      "category": "电商视觉",
+      "commerceType": "电商视频",
+      "tags": [
+        "电商视频",
+        "护肤",
+        "奢华广告",
+        "短视频",
+        "文生视频",
+        "Grok X 公开搜索"
+      ],
+      "prompt": "Create a premium luxury skincare commercial in vertical 9:16 format. Ultra-realistic beauty cinematography, high-end editorial fashion photography blended with cinematic product videography. Warm dark chocolate-brown to deep amber gradient environment with black accents and subtle baby-pink highlights. Dramatic soft spotlighting, rich shadows, shallow depth of field, creamy bokeh, glossy skin textures, luxury reflections, and sophisticated Korean-Western beauty advertising aesthetics. Smooth cinematic camera movements mixed with elegant hard cuts. Every shot must follow the sequence exactly as described below.\n\n**SCENE 1 (0:00–0:02) — PRODUCT EMERGES**\nExtreme macro shot of a glossy light-green aloe-vera pump bottle emerging slowly from deep darkness into a warm golden spotlight. Camera performs a slow push-in. Premium reflections travel across the bottle surface. Subtle fish-eye distortion appears around frame edges. Background remains deep amber and chocolate-brown with luxurious shadows.\n\n**SCENE 2 (0:02–0:03) — LUXURY REVEAL**\nClean cut. Bottle rotates slowly on a reflective surface. Camera slides elegantly around the product. Golden highlights reveal premium materials and sophisticated packaging. Shallow depth of field creates dreamy bokeh in the background.\n\n**SCENE 3 (0:03–0:05) — FIRST TOUCH**\nClean cut. Close-up of a beautiful 24-year-old blonde woman. She gently presses the pump. Thick white cream slowly dispenses into her palm. Macro lens captures creamy texture and glossy reflections. Focus alternates between bottle nozzle and cream. Fish-eye distortion subtly enhances immersion.\n\n**SCENE 4 (0:05–0:07) — SILK APPLICATION**\nClean cut. Intimate beauty close-up. The model slowly applies cream across her forehead, cheeks, and jawline using graceful luxurious movements. Camera floats around her face. Cream glides across luminous skin. Golden highlights accentuate moisture and texture.\n\nSoft dialogue:\n\"This feels like silk on my skin...\"\n\n**SCENE 5 (0:07–0:08) — GLOW TRANSFORMATION**\nClean cut. Extreme beauty close-up. Cream fully absorbs into the skin. Camera slowly pushes toward her eyes. Skin appears visibly radiant, dewy, youthful, and luminous. Soft bloom effect enhances the healthy glow while preserving realistic pores and texture.\n\n**SCENE 6 (0:08–0:10) — PRODUCT RITUAL**\nClean cut. Elegant tabletop luxury composition featuring three products:\n\n* b-Straighten PREP WASH\n* b-Smooth\n* STEP 3 POST TREATMENT\n\nCamera performs a slow cinematic slide across the lineup. Rich amber lighting reveals glossy packaging details. Sophisticated luxury atmosphere.\n\n**SCENE 7 (0:10–0:11) — SENSORY TEXTURE**\nClean cut. Extreme macro slow-motion shot of creamy liquid pouring and stretching elegantly. Thick luxurious viscosity forms smooth folds and droplets. Warm reflections shimmer across the cream. Subtle fish-eye distortion emphasizes fluid movement.\n\n**SCENE 8 (0:11–0:13) — EMPOWERED BEAUTY**\nClean cut. Hero medium shot of the blonde model wearing a delicate baby-pink luxury dress. She holds the product collection confidently. Slight low-angle framing creates empowerment. Wet-look slick bun catches soft golden highlights. Camera slowly pushes inward as she looks directly into the lens.\n\nSoft dialogue:\n\"My skin has never felt this alive.\"\n\n**SCENE 9 (0:13–0:15) — FINAL HERO FRAME**\nClean cut. Full product range arranged symmetrically in the foreground on a luxury reflective surface. Model stands softly out of focus in the background. Camera performs a final slow push-in. Warm spotlight creates elegant reflections and premium depth. Quiet luxury mood. Sophisticated beauty campaign finish.\n\nCINEMATIC REQUIREMENTS\n\n* Ultra-realistic beauty photography\n* Premium luxury skincare advertising\n* Warm chocolate-brown and deep amber color grading\n* Baby-pink accent tones\n* Glossy skin and product reflections\n* Strong shallow depth of field\n* Macro lens details throughout",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2127052914455920640/img/ZNUcg-E_BRru31J3.jpg",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2127052914455920640/img/ZNUcg-E_BRru31J3.jpg"
+      ],
+      "rawImages": [
+        "https://pbs.twimg.com/amplify_video_thumb/2127052914455920640/img/ZNUcg-E_BRru31J3.jpg"
+      ],
+      "referenceImages": [],
+      "aspectRatio": "8:9",
+      "model": "通用 AI 视频模型",
+      "mediaType": "video",
+      "videoPoster": "https://pbs.twimg.com/amplify_video_thumb/2127052914455920640/img/ZNUcg-E_BRru31J3.jpg",
+      "videoSourceUrl": "https://video.twimg.com/amplify_video/2127052914455920640/vid/avc1/1920x2160/0Hnm0woBKaPSiZVD.mp4",
+      "source": "Grok X 公开搜索",
+      "sourceUrl": "https://x.com/TRTTECH227/status/2127052987810140378",
+      "url": "https://x.com/TRTTECH227/status/2127052987810140378",
+      "domain": "x.com",
+      "date": "2026-11-30",
+      "timestamp": 1796004220139,
+      "collectedAt": "2026-11-30T02:03:40.139Z",
+      "githubSyncedAt": "2026-11-30T02:03:40.139Z",
+      "domesticSyncedAt": "2026-12-01T01:18:06.522Z"
+    },
     {
       "id": "x_2125986689805934877",
       "title": "口红巨物奢华广告",
