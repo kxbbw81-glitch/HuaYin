@@ -1,7 +1,126 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T01:18:06.523Z",
+  "updatedAt": "2026-12-01T02:05:29.566Z",
   "collections": [
+    {
+      "id": "x_2127363828057092584",
+      "title": "营多捞面动画广告",
+      "category": "电商视觉",
+      "commerceType": "电商视频",
+      "commerceUseCase": "电商视频",
+      "tags": [
+        "电商视频",
+        "方便面",
+        "食品广告",
+        "三维动画",
+        "产品包装"
+      ],
+      "prompt": "Create a high-quality, 20-second cinematic 3D animated commercial for Indomie Mi Goreng instant noodles, using the uploaded reference image as the visual guide.\n\nCharacter Consistency: A cute, cheerful little boy with big expressive brown eyes, messy dark brown hair, and a bright yellow T-shirt with teal shorts. Maintain exactly the same character design, face, hairstyle, clothing, and proportions throughout the entire video.\n\nScene 1 (0-2.5 seconds): Show the little boy happily entering a beautiful, colorful modern kitchen. An Indomie Mi Goreng packet is placed prominently on the wooden kitchen counter. The boy looks excited when he sees it.\n\nScene 2 (2.5-5 seconds): Close-up shot of the smiling boy holding an Indomie Mi Goreng packet with both hands, proudly showing the product packaging to the camera.\n\nScene 3 (5-7.5 seconds): Top-down close-up shot of the boy opening the Indomie packet. Show the crispy noodle block and individual seasoning sachets containing sauces and spices on the wooden counter.\n\nScene 4 (7.5-10 seconds): Show the boy carefully putting the noodle block into a pot of boiling water on the kitchen stove. Steam rises naturally from the pot.\n\nScene 5 (10-12.5 seconds): Close-up slow-motion shot of freshly cooked noodles being lifted from boiling water using a metal strainer. Beautiful steam and realistic noodle textures.\n\nScene 6 (12.5-15 seconds): Show the noodles being stir-fried in a pan with Indomie seasoning and sauces. A hand mixes the noodles with a spatula until they become glossy, delicious, and golden brown.\n\nScene 7 (15-17.5 seconds): Reveal a beautifully presented plate of Indomie Mi Goreng topped with a perfectly fried egg, fresh lettuce, and tomato slices. The little boy looks at the delicious meal with excitement.\n\nScene 8 (17.5-20 seconds): Close-up of the boy happily tasting the noodles with a fork. He closes his eyes with satisfaction and gives a big thumbs-up to the camera.\n\nVisual Style: Premium Pixar-style 3D animation, adorable character design, vibrant colors, realistic food textures, cinematic lighting, smooth camera movements, detailed modern kitchen environment, natural facial expressions, beautiful depth of field, and professional food-commercial cinematography.\n\nProduct Branding: Keep the original Indomie Mi Goreng packaging recognizable and consistent. Clearly showcase the product during the advertisement.\n\nAudio: Cheerful background music, playful kitchen sounds, boiling water, sizzling noodles, and a happy finishing sound effect.\n\nVideo Specifications: 20 seconds, vertical 9:16 aspect ratio, ultra-HD 4K quality, smooth animation, professional commercial production, consistent character appearance, and seamless scene transitions.",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2127363755298476032/img/o7GDNhVbCKxIW8hy.jpg",
+      "images": [
+        "https://pbs.twimg.com/media/HYXqHhnbkAAZP0g.jpg"
+      ],
+      "rawImages": [
+        "https://pbs.twimg.com/media/HYXqHhnbkAAZP0g.jpg"
+      ],
+      "referenceImages": [],
+      "aspectRatio": "9:16",
+      "model": "Seedance 2.5",
+      "mediaType": "video",
+      "videoPoster": "https://pbs.twimg.com/amplify_video_thumb/2127363755298476032/img/o7GDNhVbCKxIW8hy.jpg",
+      "videoSourceUrl": "https://video.twimg.com/amplify_video/2127363755298476032/vid/avc1/720x1280/pbprTCoWhn78nTxP.mp4",
+      "source": "Grok X 公开搜索",
+      "sourceUrl": "https://x.com/AizaAi12/status/2127363828057092584",
+      "url": "https://x.com/AizaAi12/status/2127363828057092584",
+      "domain": "x.com",
+      "date": "2026-12-01",
+      "timestamp": 1796090729566,
+      "collectedAt": "2026-12-01T02:05:29.566Z",
+      "githubSyncedAt": "2026-12-01T02:05:29.566Z",
+      "useCase": "电商视频",
+      "creator": "AizaAi12",
+      "signals": [
+        "Prompt:"
+      ],
+      "videoUrl": "https://video.twimg.com/amplify_video/2127363755298476032/vid/avc1/720x1280/pbprTCoWhn78nTxP.mp4"
+    },
+    {
+      "id": "x_2127122963556442304",
+      "title": "霜玻璃维C精华主图",
+      "category": "电商视觉",
+      "commerceType": "产品主图",
+      "commerceUseCase": "产品主图",
+      "tags": [
+        "产品主图",
+        "护肤",
+        "精华",
+        "静物",
+        "电商摄影"
+      ],
+      "prompt": "A premium e-commerce hero image of a frosted glass serum bottle with a gold dropper cap, standing on wet dark slate with two fresh orange slices beside it, soft morning light from the left, water droplets. The bottle label reads \"LUMEN\" and below it \"Vitamin C Serum 15%\" and \"30 ml\". In the top-left corner, large elegant serif text: \"Glow, bottled.\" Photorealistic product photography.",
+      "image": "https://pbs.twimg.com/media/HYUPCtSacAAdvIK.jpg",
+      "images": [
+        "https://pbs.twimg.com/media/HYUPCtSacAAdvIK.jpg"
+      ],
+      "rawImages": [
+        "https://pbs.twimg.com/media/HYUPCtSacAAdvIK.jpg"
+      ],
+      "referenceImages": [],
+      "aspectRatio": "11:10",
+      "model": "通用 AI 图像模型",
+      "mediaType": "image",
+      "source": "Grok X 公开搜索",
+      "sourceUrl": "https://x.com/kajaykumarr_/status/2127122963556442304",
+      "url": "https://x.com/kajaykumarr_/status/2127122963556442304",
+      "domain": "x.com",
+      "date": "2026-12-01",
+      "timestamp": 1796090729566,
+      "collectedAt": "2026-12-01T02:05:29.566Z",
+      "githubSyncedAt": "2026-12-01T02:05:29.566Z",
+      "useCase": "产品主图",
+      "creator": "kajaykumarr_",
+      "signals": [
+        "Full prompt:"
+      ]
+    },
+    {
+      "id": "x_2127305280757096770",
+      "title": "护手霜米色棚拍主图",
+      "category": "电商视觉",
+      "commerceType": "产品主图",
+      "commerceUseCase": "产品主图",
+      "tags": [
+        "产品主图",
+        "护手霜",
+        "棚拍",
+        "美妆个护"
+      ],
+      "prompt": "Studio shot of the product, elegantly positioned on a light beige background, soft ambient shadows, smooth gradient backdrop, high-key lighting, shallow depth of field, ultra-sharp focus on the subject, subtle reflections, minimal aesthetic, professional DSLR, premium commercial lighting setup. Keep the product exactly the same, do not change the logo, label, shape, or color.",
+      "image": "https://pbs.twimg.com/media/HYW02vdX0AAYjm4.jpg",
+      "images": [
+        "https://pbs.twimg.com/media/HYW02vdX0AAYjm4.jpg"
+      ],
+      "rawImages": [
+        "https://pbs.twimg.com/media/HYW02vdX0AAYjm4.jpg"
+      ],
+      "referenceImages": [],
+      "aspectRatio": "9:16",
+      "model": "Gemini",
+      "mediaType": "image",
+      "source": "Grok X 公开搜索",
+      "sourceUrl": "https://x.com/Viho_Huangg/status/2127305280757096770",
+      "url": "https://x.com/Viho_Huangg/status/2127305280757096770",
+      "domain": "x.com",
+      "date": "2026-12-01",
+      "timestamp": 1796090729566,
+      "collectedAt": "2026-12-01T02:05:29.566Z",
+      "githubSyncedAt": "2026-12-01T02:05:29.566Z",
+      "useCase": "产品主图",
+      "creator": "Viho_Huangg",
+      "signals": [
+        "Prompt:"
+      ]
+    },
     {
       "id": "grok_x_2126728038104858926",
       "title": "橙色MOVE精华主图",
