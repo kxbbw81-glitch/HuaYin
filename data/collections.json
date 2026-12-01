@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T02:03:40.229Z",
+  "updatedAt": "2026-12-01T01:18:06.523Z",
   "collections": [
     {
       "id": "grok_x_2126728038104858926",
@@ -35,7 +35,7 @@
       "timestamp": 1796004220139,
       "collectedAt": "2026-11-30T02:03:40.139Z",
       "githubSyncedAt": "2026-11-30T02:03:40.139Z",
-      "domesticSyncedAt": null
+      "domesticSyncedAt": "2026-12-01T01:18:06.522Z"
     },
     {
       "id": "grok_x_2127052987810140378",
@@ -72,7 +72,7 @@
       "timestamp": 1796004220139,
       "collectedAt": "2026-11-30T02:03:40.139Z",
       "githubSyncedAt": "2026-11-30T02:03:40.139Z",
-      "domesticSyncedAt": null
+      "domesticSyncedAt": "2026-12-01T01:18:06.522Z"
     },
     {
       "id": "x_2125986689805934877",
