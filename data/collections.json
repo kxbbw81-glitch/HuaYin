@@ -1,7 +1,84 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T01:18:06.523Z",
+  "updatedAt": "2026-12-04T01:54:44.519Z",
   "collections": [
+    {
+      "id": "grok_x_2127550600519041188",
+      "title": "圣诞企业祝福广告",
+      "category": "电商视觉",
+      "commerceType": "电商视频",
+      "tags": [
+        "广告",
+        "节日",
+        "圣诞",
+        "品牌",
+        "竖屏",
+        "电商视频",
+        "文生视频",
+        "Grok X 公开搜索"
+      ],
+      "prompt": "{\n  \"project\": {\n    \"title\": \"Premium Merry Christmas 2026 Business Greeting\",\n    \"duration\": \"10 seconds\",\n    \"aspect_ratio\": \"9:16\",\n    \"resolution\": \"4K\",\n    \"style\": \"Ultra-premium cinematic holiday commercial\",\n    \"purpose\": \"Universal Christmas greeting for all businesses\"\n  },\n  \"visual_style\": {\n    \"color_palette\": [\n      \"deep Christmas red\",\n      \"emerald green\",\n      \"champagne gold\",\n      \"warm ivory\"\n    ],\n    \"lighting\": \"Warm cinematic golden illumination with sparkling highlights\",\n    \"atmosphere\": \"Elegant, joyful, magical and sophisticated\",\n    \"quality\": \"Photorealistic luxury advertising production\"\n  },\n  \"timeline\": [\n    {\n      \"time\": \"0-3 seconds\",\n      \"scene\": \"A breathtaking elegant Christmas atmosphere. A beautifully decorated Christmas tree with glowing golden lights, delicate ornaments and red ribbons fills the scene. Snowflakes gently drift through the foreground. Camera slowly pushes forward.\"\n    },\n    {\n      \"time\": \"3-6 seconds\",\n      \"scene\": \"Golden sparkling particles swirl gracefully around the Christmas tree. Festive golden light trails sweep across the frame as a magical burst of light reveals elegant metallic lettering.\"\n    },\n    {\n      \"time\": \"6-10 seconds\",\n      \"scene\": \"The final composition settles into a luxurious Christmas greeting card aesthetic. Large elegant typography reads MERRY CHRISTMAS. Below it appears: Wishing You Joy, Peace, Love & Prosperity. At the bottom, reveal [BUSINESS NAME] with space for a business logo. Subtle snow continues falling as golden lights softly shimmer.\"\n    }\n  ],\n  \"text_overlay\": {\n    \"main_heading\": \"MERRY CHRISTMAS\",\n    \"subheading\": \"Wishing You Joy, Peace, Love & Prosperity\",\n    \"branding\": \"[BUSINESS NAME]\",\n    \"typography\": \"Elegant premium gold serif typography with subtle metallic reflections\",\n    \"text_accuracy\": \"All text must be correctly spelled, clear, readable and properly aligned\"\n  },\n  \"camera\": {\n    \"movement\": \"Smooth cinematic forward dolly with subtle depth and parallax\",\n    \"transitions\": \"Seamless elegant light-based transitions\",\n    \"composition\": \"Centered, balanced vertical composition\"\n  },\n  \"audio\": {\n    \"music\": \"Warm orchestral Christmas instrumental with delicate bells and magical festive accents\",\n    \"sound_effects\": \"Soft sparkling chimes and subtle festive ambience\"\n  },\n  \"negative_prompt\": [\n    \"Cartoon appearance\",\n    \"Cheap decorations\",\n    \"Visual clutter\",\n    \"Distorted Christmas ornaments\",\n    \"Misspelled text\",\n    \"Unwanted logos\",\n    \"Watermarks\",\n    \"Flickering lights\",\n    \"Sudden camera movements\",\n    \"Low-resolution textures\"\n  ],\n  \"final_output\": {\n    \"duration\": \"10 seconds\",\n    \"format\": \"Vertical 9:16\",\n    \"ending\": \"Elegant, memorable and professional Christmas business greeting\"\n  }\n}",
+      "image": "https://pbs.twimg.com/media/HYaT-91a0AA18Qb.jpg",
+      "images": [
+        "https://pbs.twimg.com/media/HYaT-91a0AA18Qb.jpg"
+      ],
+      "rawImages": [
+        "https://pbs.twimg.com/media/HYaT-91a0AA18Qb.jpg"
+      ],
+      "referenceImages": [],
+      "aspectRatio": "9:16",
+      "model": "通用 AI 视频模型",
+      "mediaType": "video",
+      "videoPoster": "https://pbs.twimg.com/media/HYaT-91a0AA18Qb.jpg",
+      "videoSourceUrl": "https://video.twimg.com/amplify_video/2127550522039402496/vid/avc1/720x1280/Zrjv5CZ7m61I6zA1.mp4",
+      "source": "Grok X 公开搜索",
+      "sourceUrl": "https://x.com/AIwithYazdan/status/2127550600519041188",
+      "url": "https://x.com/AIwithYazdan/status/2127550600519041188",
+      "domain": "x.com",
+      "date": "2026-12-04",
+      "timestamp": 1796349284400,
+      "collectedAt": "2026-12-04T01:54:44.400Z",
+      "githubSyncedAt": "2026-12-04T01:54:44.400Z",
+      "domesticSyncedAt": null
+    },
+    {
+      "id": "grok_x_2128180031881089049",
+      "title": "无线耳机开箱广告",
+      "category": "电商视觉",
+      "commerceType": "广告海报",
+      "tags": [
+        "耳机",
+        "开箱",
+        "口碑",
+        "产品",
+        "电商视频",
+        "文生视频",
+        "Grok X 公开搜索"
+      ],
+      "prompt": "A stylish woman unboxes premium wireless earbuds, shows the charging case, puts the earbuds on, and enjoys crystal-clear music. Smooth cinematic shots, realistic expressions, premium product advertisement, 4K quality.",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2128179948338999296/img/JWNoifvvJoSyfSVU.jpg",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2128179948338999296/img/JWNoifvvJoSyfSVU.jpg"
+      ],
+      "rawImages": [
+        "https://pbs.twimg.com/amplify_video_thumb/2128179948338999296/img/JWNoifvvJoSyfSVU.jpg"
+      ],
+      "referenceImages": [],
+      "aspectRatio": "16:9",
+      "model": "Google Flow",
+      "mediaType": "video",
+      "videoPoster": "https://pbs.twimg.com/amplify_video_thumb/2128179948338999296/img/JWNoifvvJoSyfSVU.jpg",
+      "videoSourceUrl": "https://video.twimg.com/amplify_video/2128179948338999296/vid/avc1/1280x720/B6q052i1Xarpu3wI.mp4",
+      "source": "Grok X 公开搜索",
+      "sourceUrl": "https://x.com/MNomanAi/status/2128180031881089049",
+      "url": "https://x.com/MNomanAi/status/2128180031881089049",
+      "domain": "x.com",
+      "date": "2026-12-04",
+      "timestamp": 1796349284400,
+      "collectedAt": "2026-12-04T01:54:44.400Z",
+      "githubSyncedAt": "2026-12-04T01:54:44.400Z",
+      "domesticSyncedAt": null
+    },
     {
       "id": "grok_x_2126728038104858926",
       "title": "橙色MOVE精华主图",
